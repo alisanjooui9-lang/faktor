@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17133d"/>
+      <stop offset="1" stop-color="#34204f"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d0a8ff"/>
+      <stop offset="1" stop-color="#805cff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="1" stop-color="#ffad52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <g stroke="#c5a5ff" stroke-width="1" opacity=".12">
+    <path d="M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200 M0 700H1200"/>
+    <path d="M100 0V850 M200 0V850 M300 0V850 M400 0V850 M500 0V850 M600 0V850 M700 0V850 M800 0V850 M900 0V850 M1000 0V850 M1100 0V850"/>
+  </g>
+
+  <text x="600" y="70" fill="#ffe9a8" font-size="25" font-family="Tahoma" text-anchor="middle">ریاضی هشتم | راهنمای تصویری فصل هفتم</text>
+  <text x="600" y="140" fill="white" font-size="60" font-weight="bold" font-family="Tahoma" text-anchor="middle">توان و جذر</text>
+  <text x="600" y="180" fill="#d5c9ff" font-size="22" font-family="Tahoma" text-anchor="middle">نمایش کوتاه ضرب‌های تکراری و ریشه دوم</text>
+
+  <!-- توان -->
+  <rect x="630" y="220" width="510" height="230" rx="25" fill="#211e50" stroke="#a78bfa" stroke-width="2"/>
+  <text x="885" y="265" fill="#d0a8ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱. توان چیست؟</text>
+  <text x="885" y="330" fill="white" font-size="54" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳⁴ = ۳ × ۳ × ۳ × ۳</text>
+  <text x="885" y="375" fill="#ffe9a8" font-size="30" font-family="Tahoma" text-anchor="middle">۳⁴ = ۸۱</text>
+  <text x="885" y="415" fill="#cfc8ff" font-size="20" font-family="Tahoma" text-anchor="middle">۳ پایه و ۴ توان است.</text>
+
+  <!-- قانون های توان -->
+  <rect x="60" y="220" width="530" height="230" rx="25" fill="#211e50" stroke="#55d9ff" stroke-width="2"/>
+  <text x="325" y="265" fill="#8cf4ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲. چند قانون مهم توان</text>
+  <text x="325" y="315" fill="white" font-size="27" font-family="Tahoma" text-anchor="middle">۲³ × ۲² = ۲⁵</text>
+  <text x="325" y="355" fill="white" font-size="27" font-family="Tahoma" text-anchor="middle">۵⁴ ÷ ۵² = ۵²</text>
+  <text x="325" y="395" fill="#ffe9a8" font-size="25" font-family="Tahoma" text-anchor="middle">(۲³)² = ۲⁶</text>
+  <text x="325" y="430" fill="#cfc8ff" font-size="17" font-family="Tahoma" text-anchor="middle">در ضرب پایه‌های مساوی، توان‌ها جمع می‌شوند.</text>
+
+  <!-- جذر -->
+  <rect x="60" y="490" width="530" height="260" rx="25" fill="#211e50" stroke="#ffbf69" stroke-width="2"/>
+  <text x="325" y="535" fill="#ffd18c" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳. جذر یا ریشه دوم</text>
+  <text x="325" y="605" fill="white" font-size="55" font-weight="bold" font-family="Tahoma" text-anchor="middle">√۴۹ = ۷</text>
+  <text x="325" y="650" fill="#8cf4ff" font-size="25" font-family="Tahoma" text-anchor="middle">چون ۷ × ۷ = ۴۹</text>
+  <rect x="170" y="680" width="310" height="45" rx="13" fill="#46366d"/>
+  <text x="325" y="711" fill="#ffe9a8" font-size="21" font-family="Tahoma" text-anchor="middle">۷² = ۴۹</text>
+
+  <!-- مربع و مساحت -->
+  <rect x="630" y="490" width="510" height="260" rx="25" fill="#211e50" stroke="#52d9a8" stroke-width="2"/>
+  <text x="885" y="535" fill="#78f0bd" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۴. ارتباط توان با مساحت مربع</text>
+  <rect x="790" y="565" width="190" height="125" rx="5" fill="#52d9a8" fill-opacity=".2" stroke="#78f0bd" stroke-width="4"/>
+  <path d="M790 700H980 M775 565V690" stroke="#ffe9a8" stroke-width="2"/>
+  <text x="885" y="625" fill="white" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۵ × ۵</text>
+  <text x="885" y="650" fill="#ffe9a8" font-size="21" font-family="Tahoma" text-anchor="middle">۲۵</text>
+  <text x="885" y="730" fill="#cfc8ff" font-size="20" font-family="Tahoma" text-anchor="middle">مساحت مربع = ضلع × ضلع</text>
+
+  <rect x="60" y="775" width="1080" height="45" rx="15" fill="#392b68"/>
+  <text x="600" y="805" fill="#ffe9a8" font-size="20" font-family="Tahoma" text-anchor="middle">توان، ضرب تکراری را کوتاه می‌کند؛ جذر، عمل معکوس توان دوم است.</text>
+</svg>
