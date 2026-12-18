@@ -261,6 +261,47 @@
         50% { transform: translateY(-12px); }
       }
 
+      /* موشن‌گرافیک‌های اختصاصی و سبک برای هر فصل */
+      .factor-motion-pro {
+        min-height: 245px;
+        isolation: isolate;
+        border: 1px solid rgba(115,225,220,.25);
+        background: radial-gradient(ellipse at 50% 45%,rgba(75,190,190,.22),transparent 62%),linear-gradient(135deg,#101d3c,#102f3a);
+        box-shadow: inset 0 1px rgba(255,255,255,.1),0 16px 38px rgba(0,0,0,.2);
+      }
+      .factor-motion-pro:before,.factor-motion-pro:after { content:"";position:absolute;border:1px solid rgba(125,230,220,.16);border-radius:50%;width:210px;height:210px;animation:fmOrbit 18s linear infinite; }
+      .factor-motion-pro:after { width:280px;height:280px;animation-direction:reverse; }
+      .fm-glow { position:absolute;width:130px;height:130px;border-radius:50%;background:#32cdb2;filter:blur(65px);opacity:.2;animation:fmGlow 5s ease-in-out infinite alternate; }
+      .fm-scene { position:relative;z-index:2;width:min(100%,520px);min-height:165px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;font-weight:800; }
+      .factor-motion-label { z-index:3; }
+      .fm-caption { color:#b9e8e5;font-size:12px;font-weight:600;letter-spacing:.2px; }
+      .fm-numberline { width:85%;display:flex;align-items:center;justify-content:space-between;position:relative;color:#fff;font-size:16px; }
+      .fm-numberline i { height:3px;flex:1;background:linear-gradient(90deg,#61e4cf,#7a9dff);margin:0 8px;border-radius:8px; }
+      .fm-numberline b { color:#ffd27b;font-size:24px; }
+      .fm-point { position:absolute;width:13px;height:13px;border-radius:50%;background:#ffcf70;box-shadow:0 0 0 7px #ffcf7030,0 0 20px #ffcf70;left:25%;animation:fmTravel 4s ease-in-out infinite alternate; }
+      .fm-factor-tree { display:flex;flex-direction:column;align-items:center;gap:5px;font-size:15px; }
+      .fm-factor-tree>b,.fm-factor-tree span { padding:5px 13px;border:1px solid #6ce1ce88;border-radius:10px;background:#1b5260;box-shadow:0 5px 16px #0003; }
+      .fm-factor-tree>div { display:flex;gap:30px; }
+      .fm-factor-tree i { height:10px;width:1px;background:#8cebd9; }
+      .fm-polygons { display:flex;align-items:center;gap:20px;font-size:52px;color:#76e5d3;text-shadow:0 0 20px #49d9c477; }
+      .fm-polygons span { animation:fmBob 2.8s ease-in-out infinite; }
+      .fm-polygons span:nth-child(2) { animation-delay:.35s;color:#ffd27b; }
+      .fm-polygons span:nth-child(3) { animation-delay:.7s;color:#a89bff; }
+      .fm-equation { display:grid;grid-template-columns:auto auto auto;gap:8px 14px;align-items:center;text-align:center;font-size:clamp(17px,4vw,25px); }
+      .fm-equation b { color:#ffd27b; }.fm-equation strong { color:#70e4d1; }.fm-equation i,.fm-equation em { grid-column:1/-1;font-size:14px;color:#c4c9ff;font-style:normal; }
+      .fm-vectors { display:flex;align-items:center;gap:22px;font-size:44px;color:#77e6d3; }.fm-vectors strong { color:#ffd27b;font-size:60px;animation:fmBob 2s infinite; }.fm-vectors i { font-size:12px;color:#d4d8ff;font-style:normal; }
+      .fm-triangle svg { width:min(240px,65vw);height:125px;overflow:visible;animation:fmBob 3s ease-in-out infinite; }
+      .fm-powers { display:flex;align-items:center;gap:9px;flex-wrap:wrap;justify-content:center;font-size:26px; }.fm-powers span { color:#7be6d4; }.fm-powers strong { color:#ffd27b; }.fm-powers i { width:100%;text-align:center;font-size:15px;color:#d5d8ff;font-style:normal; }
+      .fm-bars { height:115px;display:flex;align-items:flex-end;gap:14px;padding:8px 15px;border-bottom:2px solid #b6d9e8; }.fm-bars i { width:24px;height:var(--h);border-radius:7px 7px 2px 2px;background:linear-gradient(0deg,#5977d9,#63e2c9);box-shadow:0 0 16px #57d9c355;transform-origin:bottom;animation:fmGrow 1.4s cubic-bezier(.2,.8,.2,1) both; }
+      .fm-circle { width:120px;height:120px;border:3px solid #70e2d0;border-radius:50%;position:relative;box-shadow:0 0 25px #54dcca55;animation:fmBob 3s ease-in-out infinite; }.fm-circle i { position:absolute;width:60px;height:2px;background:#ffd27b;left:50%;top:50%;transform-origin:left; }.fm-circle b { position:absolute;width:9px;height:9px;background:#ffd27b;border-radius:50%;left:calc(50% - 4px);top:calc(50% - 4px); }.fm-circle span,.fm-circle em { position:absolute;font-size:10px;color:#fff;font-style:normal; }.fm-circle span {left:42%;top:43%;}.fm-circle em {left:67%;top:54%; }
+      @keyframes fmOrbit { to { transform:rotate(360deg); } }
+      @keyframes fmGlow { to { transform:translate(30px,-12px) scale(1.25);opacity:.32; } }
+      @keyframes fmBob { 50% { transform:translateY(-8px); } }
+      @keyframes fmTravel { to { left:75%; } }
+      @keyframes fmGrow { from { transform:scaleY(.08);opacity:.35; } to { transform:scaleY(1);opacity:1; } }
+      @media(max-width:480px) { .factor-motion-pro { min-height:225px;padding:15px; }.fm-scene {min-height:150px}.fm-polygons {gap:12px;font-size:43px}.fm-bars {gap:9px} }
+      @media(prefers-reduced-motion:reduce) { .factor-motion-pro *, .factor-motion-pro:before,.factor-motion-pro:after { animation:none!important; } }
+
       .learning-steps {
         display: grid;
         gap: 12px;
@@ -355,18 +396,22 @@
 
   function renderMotion(chapterId) {
     const info = getMotionInfo(chapterId);
-
+    const visuals = {
+      1: `<div class="fm-numberline"><span>−۵</span><i></i><b>۰</b><i></i><strong>+۵</strong><em class="fm-point"></em></div><div class="fm-caption">حرکت روی محور اعداد</div>`,
+      2: `<div class="fm-factor-tree"><b>۶۰</b><i></i><div><span>۲</span><span>۳۰</span></div><i></i><div><span>۲</span><span>۱۵</span></div><i></i><div><span>۳</span><span>۵</span></div></div><div class="fm-caption">تجزیه به عامل‌های اول</div>`,
+      3: `<div class="fm-polygons"><span class="fm-triangle">△</span><span class="fm-square">□</span><span class="fm-hex">⬡</span></div><div class="fm-caption">چندضلعی‌ها و تقارن</div>`,
+      4: `<div class="fm-equation"><span>۲x + ۳</span><b>=</b><strong>۱۱</strong><i>−۳</i><em>۲x = ۸</em></div><div class="fm-caption">حل مرحله‌ای معادله</div>`,
+      5: `<div class="fm-vectors"><span>→</span><span>↑</span><strong>↗</strong><i>بردار برآیند</i></div><div class="fm-caption">اندازه و جهت بردار</div>`,
+      6: `<div class="fm-triangle"><svg viewBox="0 0 240 150" role="img" aria-label="مثلث با زاویه‌های داخلی"><path d="M120 12 L18 132 L222 132 Z" fill="rgba(68,210,190,.12)" stroke="#66e5d0" stroke-width="3"/><path d="M120 12 L120 132" stroke="#ffd27b" stroke-dasharray="5 5"/><text x="120" y="35" fill="white" text-anchor="middle" font-size="13">۶۰°</text><text x="45" y="120" fill="white" font-size="13">۶۰°</text><text x="170" y="120" fill="white" font-size="13">۶۰°</text></svg></div><div class="fm-caption">مجموع زاویه‌های مثلث: ۱۸۰°</div>`,
+      7: `<div class="fm-powers"><span>۲</span><b>×</b><span>۲</span><b>×</b><span>۲</span><strong>= ۸</strong><i>√۲۵ = ۵</i></div><div class="fm-caption">توان و جذر</div>`,
+      8: `<div class="fm-bars"><i style="--h:35%"></i><i style="--h:65%"></i><i style="--h:48%"></i><i style="--h:90%"></i><i style="--h:58%"></i></div><div class="fm-caption">نمایش تصویری داده‌ها</div>`,
+      9: `<div class="fm-circle"><i></i><b></b><span>مرکز</span><em>شعاع</em></div><div class="fm-caption">مرکز، شعاع و قطر دایره</div>`
+    };
     return `
-      <section class="factor-motion" aria-label="نمایش متحرک آموزشی">
-        <span class="factor-motion-dot"></span>
-        <span class="factor-motion-dot"></span>
-        <span class="factor-motion-dot"></span>
-        <div class="factor-motion-symbol">
-          ${escapeHTML(info[0])}
-        </div>
-        <span class="factor-motion-label">
-          ${escapeHTML(info[1])}
-        </span>
+      <section class="factor-motion factor-motion-pro fm-chapter-${chapterId}" aria-label="موشن گرافیک آموزشی">
+        <div class="fm-glow"></div>
+        <div class="fm-scene">${visuals[chapterId] || visuals[1]}</div>
+        <span class="factor-motion-label">${escapeHTML(info[1])}</span>
       </section>
     `;
   }
