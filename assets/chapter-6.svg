@@ -1,0 +1,72 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17133d"/>
+      <stop offset="1" stop-color="#123b55"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8cf4ff"/>
+      <stop offset="1" stop-color="#459aff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a3"/>
+      <stop offset="1" stop-color="#ffad52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <g stroke="#a8c9ff" stroke-width="1" opacity=".12">
+    <path d="M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200 M0 700H1200"/>
+    <path d="M100 0V850 M200 0V850 M300 0V850 M400 0V850 M500 0V850 M600 0V850 M700 0V850 M800 0V850 M900 0V850 M1000 0V850 M1100 0V850"/>
+  </g>
+
+  <text x="600" y="70" fill="#ffe7a3" font-size="25" font-family="Tahoma" text-anchor="middle">ریاضی هشتم | راهنمای تصویری فصل ششم</text>
+  <text x="600" y="140" fill="white" font-size="60" font-weight="bold" font-family="Tahoma" text-anchor="middle">مثلث</text>
+  <text x="600" y="180" fill="#c6d9ff" font-size="22" font-family="Tahoma" text-anchor="middle">شکل‌ها، زاویه‌ها و رابطه‌های مهم مثلث</text>
+
+  <!-- معرفی مثلث -->
+  <rect x="630" y="220" width="510" height="250" rx="25" fill="#172e55" stroke="#55d9ff" stroke-width="2"/>
+  <text x="885" y="260" fill="#8cf4ff" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱. مثلث چیست؟</text>
+  <text x="885" y="300" fill="white" font-size="22" font-family="Tahoma" text-anchor="middle">شکلی با سه ضلع، سه رأس و سه زاویه</text>
+  <polygon points="885,325 780,430 990,430" fill="#459aff" fill-opacity=".18" stroke="#8cf4ff" stroke-width="5"/>
+  <circle cx="885" cy="325" r="6" fill="#ffe7a3"/>
+  <circle cx="780" cy="430" r="6" fill="#ffe7a3"/>
+  <circle cx="990" cy="430" r="6" fill="#ffe7a3"/>
+  <text x="885" y="315" fill="#ffe7a3" font-size="21" font-family="Tahoma" text-anchor="middle">A</text>
+  <text x="760" y="445" fill="#ffe7a3" font-size="21" font-family="Tahoma">B</text>
+  <text x="1005" y="445" fill="#ffe7a3" font-size="21" font-family="Tahoma">C</text>
+  <text x="885" y="460" fill="#c6d9ff" font-size="17" font-family="Tahoma" text-anchor="middle">مثلث ABC</text>
+
+  <!-- مجموع زاویه ها -->
+  <rect x="60" y="220" width="530" height="250" rx="25" fill="#172e55" stroke="#a78bfa" stroke-width="2"/>
+  <text x="325" y="260" fill="#c5a5ff" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲. مجموع زاویه‌های داخلی</text>
+  <text x="325" y="315" fill="white" font-size="31" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱۸۰ درجه</text>
+  <polygon points="325,335 190,425 460,425" fill="#a78bfa" fill-opacity=".15" stroke="#c5a5ff" stroke-width="4"/>
+  <path d="M325 335L325 425" stroke="#ffe7a3" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="325" y="455" fill="#ffe7a3" font-size="18" font-family="Tahoma" text-anchor="middle">زاویه اول + زاویه دوم + زاویه سوم = ۱۸۰°</text>
+
+  <!-- انواع مثلث -->
+  <rect x="60" y="500" width="1080" height="265" rx="25" fill="#172e55" stroke="#ffbf69" stroke-width="2"/>
+  <text x="600" y="545" fill="#ffd18c" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳. دسته‌بندی مثلث‌ها بر اساس ضلع‌ها</text>
+
+  <!-- متساوی الاضلاع -->
+  <polygon points="230,590 170,685 290,685" fill="#55d9ff" fill-opacity=".2" stroke="#8cf4ff" stroke-width="4"/>
+  <path d="M195 638L205 645 M255 645L265 638 M225 685V673" stroke="#8cf4ff" stroke-width="3"/>
+  <text x="230" y="720" fill="#8cf4ff" font-size="21" font-family="Tahoma" text-anchor="middle">متساوی‌الاضلاع</text>
+  <text x="230" y="748" fill="white" font-size="17" font-family="Tahoma" text-anchor="middle">سه ضلع برابر</text>
+
+  <!-- متساوی الساقین -->
+  <polygon points="600,585 535,685 665,685" fill="#a78bfa" fill-opacity=".2" stroke="#c5a5ff" stroke-width="4"/>
+  <path d="M563 638L575 643 M625 643L637 638" stroke="#c5a5ff" stroke-width="3"/>
+  <text x="600" y="720" fill="#c5a5ff" font-size="21" font-family="Tahoma" text-anchor="middle">متساوی‌الساقین</text>
+  <text x="600" y="748" fill="white" font-size="17" font-family="Tahoma" text-anchor="middle">دو ضلع برابر</text>
+
+  <!-- مختلف الاضلاع -->
+  <polygon points="930,590 850,685 1050,685" fill="#ffbf69" fill-opacity=".2" stroke="#ffd18c" stroke-width="4"/>
+  <text x="950" y="720" fill="#ffd18c" font-size="21" font-family="Tahoma" text-anchor="middle">مختلف‌الاضلاع</text>
+  <text x="950" y="748" fill="white" font-size="17" font-family="Tahoma" text-anchor="middle">سه ضلع نابرابر</text>
+
+  <text x="600" y="815" fill="#c6d9ff" font-size="18" font-family="Tahoma" text-anchor="middle">نکته: در هر مثلث، مجموع دو ضلع از ضلع سوم بیشتر است.</text>
+</svg>
