@@ -1,0 +1,167 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101536"/>
+      <stop offset="50%" stop-color="#30216e"/>
+      <stop offset="100%" stop-color="#075b78"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a98aff"/>
+      <stop offset="100%" stop-color="#6749d9"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8ffaff"/>
+      <stop offset="100%" stop-color="#29b9dc"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0ad"/>
+      <stop offset="100%" stop-color="#ffad58"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <!-- ستاره‌ها و پس‌زمینه -->
+  <g fill="#fff" opacity=".7">
+    <circle cx="80" cy="90" r="3"/>
+    <circle cx="220" cy="180" r="2"/>
+    <circle cx="1080" cy="100" r="4"/>
+    <circle cx="1020" cy="760" r="3"/>
+    <circle cx="150" cy="730" r="3"/>
+    <circle cx="600" cy="80" r="2"/>
+    <circle cx="850" cy="180" r="2"/>
+    <circle cx="350" cy="800" r="3"/>
+    <circle cx="1130" cy="420" r="3"/>
+    <circle cx="70" cy="420" r="2"/>
+  </g>
+
+  <g stroke="#fff" fill="none" opacity=".09">
+    <circle cx="600" cy="400" r="320"/>
+    <circle cx="600" cy="400" r="260"/>
+    <path d="M40 400 H1160 M600 40 V810"/>
+  </g>
+
+  <!-- سربرگ -->
+  <rect x="375" y="30" width="450" height="55" rx="27"
+        fill="#fff" opacity=".10" stroke="#bbaaff"/>
+
+  <text x="600" y="67" text-anchor="middle"
+        font-family="Tahoma" font-size="24" font-weight="bold"
+        fill="#d9ceff">دنیای شگفت‌انگیز ریاضی هشتم</text>
+
+  <text x="600" y="155" text-anchor="middle"
+        font-family="Tahoma" font-size="57" font-weight="bold"
+        fill="#fff">فصل دوم: عددهای اول</text>
+
+  <text x="600" y="202" text-anchor="middle"
+        font-family="Tahoma" font-size="25"
+        fill="#9ff6ff">سفر به دنیای رازآلود اعداد و بخش‌پذیری</text>
+
+  <!-- کارت تعریف عدد اول -->
+  <rect x="650" y="235" width="490" height="190" rx="25"
+        fill="#fff" fill-opacity=".08"
+        stroke="#8fefff" stroke-width="2"/>
+
+  <text x="895" y="280" text-anchor="middle"
+        font-family="Tahoma" font-size="30" font-weight="bold"
+        fill="#8ffaff">عدد اول چیست؟</text>
+
+  <text x="895" y="326" text-anchor="middle"
+        font-family="Tahoma" font-size="22" fill="#fff">
+    <tspan x="895" dy="0">عدد طبیعی بزرگ‌تر از ۱ که دقیقاً</tspan>
+    <tspan x="895" dy="38">دو شمارندهٔ مثبت دارد: ۱ و خودش.</tspan>
+  </text>
+
+  <text x="895" y="400" text-anchor="middle"
+        font-family="Tahoma" font-size="21" fill="#ffe59a">
+    نمونه: ۲، ۳، ۵، ۷، ۱۱
+  </text>
+
+  <!-- کریستال مرکزی -->
+  <g filter="url(#glow)">
+    <path d="M400 250 L500 325 L465 465 L335 465 L300 325 Z"
+          fill="url(#purple)" stroke="#d7ccff" stroke-width="4"/>
+    <path d="M400 250 L400 465 M300 325 L465 465 M500 325 L335 465"
+          stroke="#fff" stroke-width="3" opacity=".5" fill="none"/>
+    <circle cx="400" cy="360" r="65" fill="#19265e"
+            stroke="#fff" stroke-width="3"/>
+    <text x="400" y="385" text-anchor="middle"
+          font-family="Tahoma" font-size="75" font-weight="bold"
+          fill="#fff">۷</text>
+  </g>
+
+  <text x="400" y="510" text-anchor="middle"
+        font-family="Tahoma" font-size="24" font-weight="bold"
+        fill="#ffe59a">یک عدد اول</text>
+
+  <!-- کارت عدد مرکب -->
+  <rect x="60" y="235" width="300" height="190" rx="25"
+        fill="#fff" fill-opacity=".08"
+        stroke="#ffb5a2" stroke-width="2"/>
+
+  <text x="210" y="280" text-anchor="middle"
+        font-family="Tahoma" font-size="29" font-weight="bold"
+        fill="#ffb5a2">عدد مرکب</text>
+
+  <text x="210" y="345" text-anchor="middle"
+        font-family="Tahoma" font-size="48" font-weight="bold"
+        fill="#fff">۱۲</text>
+
+  <text x="210" y="390" text-anchor="middle"
+        font-family="Tahoma" font-size="20"
+        fill="#fff">۱، ۲، ۳، ۴، ۶، ۱۲</text>
+
+  <text x="210" y="415" text-anchor="middle"
+        font-family="Tahoma" font-size="15"
+        fill="#ffcfbd">بیش از دو شمارنده</text>
+
+  <!-- جدول مقایسه -->
+  <rect x="60" y="545" width="1080" height="110" rx="22"
+        fill="#fff" fill-opacity=".08"
+        stroke="#a99aff" stroke-width="1.5"/>
+
+  <text x="600" y="580" text-anchor="middle"
+        font-family="Tahoma" font-size="25" font-weight="bold"
+        fill="#fff">تفاوت عدد اول و عدد مرکب</text>
+
+  <path d="M600 590 V640" stroke="#fff" opacity=".3"/>
+
+  <text x="850" y="615" text-anchor="middle"
+        font-family="Tahoma" font-size="21" fill="#8ffaff">
+    عدد اول: دقیقاً دو شمارنده
+  </text>
+
+  <text x="350" y="615" text-anchor="middle"
+        font-family="Tahoma" font-size="21" fill="#ffb5a2">
+    عدد مرکب: بیشتر از دو شمارنده
+  </text>
+
+  <!-- تجزیه به عوامل اول -->
+  <rect x="60" y="680" width="1080" height="125" rx="23"
+        fill="#fff" fill-opacity=".08"
+        stroke="#ffdf91" stroke-width="2"/>
+
+  <text x="600" y="720" text-anchor="middle"
+        font-family="Tahoma" font-size="27" font-weight="bold"
+        fill="#ffe59a">نمونه تجزیه به عوامل اول</text>
+
+  <text x="600" y="772" text-anchor="middle"
+        font-family="Tahoma" font-size="32" font-weight="bold"
+        fill="#fff">۱۲ = ۲ × ۲ × ۳ = ۲² × ۳</text>
+
+  <text x="600" y="798" text-anchor="middle"
+        font-family="Tahoma" font-size="16"
+        fill="#9ffaff">همه عوامل به‌دست‌آمده عدد اول هستند.</text>
+
+  <text x="600" y="835" text-anchor="middle"
+        font-family="Tahoma" font-size="17"
+        fill="#d8d1ff">FACTOR • آموزش تصویری ریاضی هشتم</text>
+</svg>
