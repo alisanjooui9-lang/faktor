@@ -1,0 +1,72 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b3d"/>
+      <stop offset="1" stop-color="#102f4b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8cf4ff"/>
+      <stop offset="1" stop-color="#398dff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe8a6"/>
+      <stop offset="1" stop-color="#ffad52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <g stroke="#86caff" stroke-width="1" opacity=".12">
+    <path d="M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200 M0 700H1200"/>
+    <path d="M100 0V850 M200 0V850 M300 0V850 M400 0V850 M500 0V850 M600 0V850 M700 0V850 M800 0V850 M900 0V850 M1000 0V850 M1100 0V850"/>
+  </g>
+
+  <text x="600" y="70" fill="#ffe8a6" font-size="25" font-family="Tahoma" text-anchor="middle">ریاضی هشتم | راهنمای تصویری فصل پنجم</text>
+  <text x="600" y="140" fill="white" font-size="58" font-weight="bold" font-family="Tahoma" text-anchor="middle">بردار و مختصات</text>
+  <text x="600" y="180" fill="#b9d8ff" font-size="22" font-family="Tahoma" text-anchor="middle">جهت، اندازه و جایگاه نقاط روی صفحه</text>
+
+  <!-- بردار -->
+  <rect x="630" y="220" width="510" height="245" rx="25" fill="#172e55" stroke="#54d9ff" stroke-width="2"/>
+  <text x="885" y="260" fill="#8cf4ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱. بردار چیست؟</text>
+  <text x="885" y="300" fill="white" font-size="22" font-family="Tahoma" text-anchor="middle">پاره‌خط جهت‌داری که اندازه و جهت دارد.</text>
+  <line x1="760" y1="375" x2="1010" y2="375" stroke="url(#cyan)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M990 350L1035 375L990 400Z" fill="#8cf4ff"/>
+  <circle cx="760" cy="375" r="9" fill="#ffe8a6"/>
+  <text x="760" y="420" fill="#ffe8a6" font-size="20" font-family="Tahoma" text-anchor="middle">مبدأ</text>
+  <text x="1030" y="420" fill="#8cf4ff" font-size="20" font-family="Tahoma" text-anchor="middle">مقصد</text>
+  <text x="885" y="450" fill="#c6d9ff" font-size="17" font-family="Tahoma" text-anchor="middle">نوک پیکان جهت بردار را نشان می‌دهد.</text>
+
+  <!-- مختصات -->
+  <rect x="60" y="220" width="530" height="410" rx="25" fill="#172e55" stroke="#a78bfa" stroke-width="2"/>
+  <text x="325" y="260" fill="#c5a5ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲. صفحه مختصات</text>
+  <g stroke="#5475a8" stroke-width="1" opacity=".6">
+    <path d="M150 330H500 M150 370H500 M150 410H500 M150 450H500 M150 490H500 M150 530H500"/>
+    <path d="M190 300V560 M230 300V560 M270 300V560 M310 300V560 M350 300V560 M390 300V560 M430 300V560 M470 300V560"/>
+  </g>
+  <line x1="150" y1="450" x2="520" y2="450" stroke="white" stroke-width="3"/>
+  <line x1="310" y1="570" x2="310" y2="295" stroke="white" stroke-width="3"/>
+  <path d="M515 442L530 450L515 458Z" fill="white"/>
+  <path d="M302 300L310 285L318 300Z" fill="white"/>
+  <text x="535" y="475" fill="white" font-size="20" font-family="Tahoma">x</text>
+  <text x="330" y="300" fill="white" font-size="20" font-family="Tahoma">y</text>
+  <text x="290" y="475" fill="#ffe8a6" font-size="17" font-family="Tahoma">۰</text>
+  <circle cx="430" cy="370" r="10" fill="#ffe8a6"/>
+  <path d="M430 370V450 M310 370H430" stroke="#ffe8a6" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="445" y="355" fill="#ffe8a6" font-size="22" font-family="Tahoma">A</text>
+  <text x="325" y="600" fill="#b9d8ff" font-size="20" font-family="Tahoma" text-anchor="middle">نقطه A = (۳ ، ۲)</text>
+
+  <!-- مؤلفه ها -->
+  <rect x="630" y="495" width="510" height="135" rx="25" fill="#172e55" stroke="#ffbf69" stroke-width="2"/>
+  <text x="885" y="535" fill="#ffd18c" font-size="28" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳. مؤلفه‌های بردار</text>
+  <text x="885" y="578" fill="white" font-size="25" font-family="Tahoma" text-anchor="middle">بردار = (تغییر افقی ، تغییر عمودی)</text>
+  <text x="885" y="610" fill="#8cf4ff" font-size="19" font-family="Tahoma" text-anchor="middle">مثال: (۳ ، ۲) یعنی ۳ واحد راست و ۲ واحد بالا</text>
+
+  <!-- مثال -->
+  <rect x="60" y="660" width="1080" height="125" rx="25" fill="#202c58" stroke="#52d9a8" stroke-width="2"/>
+  <text x="600" y="700" fill="#78f0bd" font-size="28" font-weight="bold" font-family="Tahoma" text-anchor="middle">۴. یک مثال کاربردی</text>
+  <text x="600" y="745" fill="white" font-size="24" font-family="Tahoma" text-anchor="middle">اگر از نقطه (۱ ، ۱) سه خانه به راست و دو خانه به بالا برویم،</text>
+  <text x="600" y="775" fill="#ffe8a6" font-size="25" font-weight="bold" font-family="Tahoma" text-anchor="middle">به نقطه (۴ ، ۳) می‌رسیم.</text>
+
+  <text x="600" y="825" fill="#b9d8ff" font-size="18" font-family="Tahoma" text-anchor="middle">با شناخت مختصات، جای هر نقطه را پیدا کن.</text>
+</svg>
