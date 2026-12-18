@@ -1010,31 +1010,81 @@
      EXAM START
   ------------------------------------------------ */
 
+  function launchConnectedExam(type, title, options = {}, fallbackQuestions = []) {
+    const examAPI = window.FACTOR_EXAM_API;
+
+    // در صورت در دسترس بودن موتور چهارنوعی، همان موتور اجرا می‌شود.
+    if (examAPI && typeof examAPI.start === "function") {
+      examAPI.start({
+        type,
+        title,
+        chapterId: options.chapterId,
+        lessonIndex: options.lessonIndex,
+        onComplete(result) {
+          student.scores.push({
+            title,
+            score: result.score,
+            correct: result.correct + result.partial * 0.5,
+            total: result.total,
+            date: result.date
+          });
+
+          saveProgress();
+          returnFromQuiz();
+        },
+        onExit() {
+          returnFromQuiz();
+        }
+      });
+      return;
+    }
+
+    // مسیر جایگزین برای زمانی که موتور آزمون بارگذاری نشده باشد.
+    currentQuiz = fallbackQuestions;
+    startQuiz(title);
+  }
+
   function startLessonExam(chapterId, lessonIndex) {
     returnPage = "lesson";
-    currentQuiz = buildLessonQuestions(chapterId, lessonIndex);
+    const title = `آزمون درس ${lessonIndex + 1} - فصل ${chapterId}`;
 
-    startQuiz(
-      `آزمون درس ${lessonIndex + 1} - فصل ${chapterId}`
+    launchConnectedExam(
+      "lesson",
+      title,
+      {chapterId, lessonIndex},
+      buildLessonQuestions(chapterId, lessonIndex)
     );
   }
 
   function startChapterExam(chapterId) {
     returnPage = "chapter";
-    currentQuiz = buildChapterQuestions(chapterId);
+    const title = `آزمون فصل ${chapterId}`;
 
-    startQuiz(`آزمون فصل ${chapterId}`);
+    launchConnectedExam(
+      "chapter",
+      title,
+      {chapterId},
+      buildChapterQuestions(chapterId)
+    );
   }
 
   function startExam(type) {
     returnPage = "dashboard";
 
     if (type === "midterm") {
-      currentQuiz = buildMidtermQuestions();
-      startQuiz("آزمون میان‌ترم");
+      launchConnectedExam(
+        "midterm",
+        "آزمون میان‌ترم",
+        {},
+        buildMidtermQuestions()
+      );
     } else {
-      currentQuiz = buildFinalQuestions();
-      startQuiz("آزمون پایان‌ترم");
+      launchConnectedExam(
+        "final",
+        "آزمون پایان‌ترم",
+        {},
+        buildFinalQuestions()
+      );
     }
   }
 
