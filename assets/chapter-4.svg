@@ -1,0 +1,76 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b3d"/>
+      <stop offset="1" stop-color="#25104b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe29a"/>
+      <stop offset="1" stop-color="#f6a84b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7cecff"/>
+      <stop offset="1" stop-color="#459bff"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <g opacity=".15" stroke="#9eafff" stroke-width="1">
+    <path d="M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200 M0 700H1200"/>
+    <path d="M100 0V850 M200 0V850 M300 0V850 M400 0V850 M500 0V850 M600 0V850 M700 0V850 M800 0V850 M900 0V850 M1000 0V850 M1100 0V850"/>
+  </g>
+
+  <circle cx="1050" cy="110" r="95" fill="#7955ff" opacity=".14" filter="url(#shadow)"/>
+  <circle cx="120" cy="720" r="120" fill="#00d9ff" opacity=".10" filter="url(#shadow)"/>
+
+  <text x="600" y="75" fill="#ffe29a" font-size="25" font-family="Tahoma" text-anchor="middle">ریاضی هشتم | راهنمای تصویری فصل چهارم</text>
+  <text x="600" y="145" fill="white" font-size="58" font-weight="bold" font-family="Tahoma" text-anchor="middle">جبر و معادله</text>
+  <text x="600" y="185" fill="#b9c9ff" font-size="22" font-family="Tahoma" text-anchor="middle">از عبارت‌های جبری تا حل معادله</text>
+
+  <!-- کارت متغیر -->
+  <rect x="630" y="220" width="510" height="180" rx="25" fill="#172b55" stroke="#55c9ff" stroke-width="2"/>
+  <text x="885" y="260" fill="#7cecff" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱. متغیر چیست؟</text>
+  <text x="885" y="305" fill="white" font-size="24" font-family="Tahoma" text-anchor="middle">حرفی برای نمایش یک عدد نامعلوم</text>
+  <rect x="810" y="325" width="150" height="52" rx="14" fill="#244a80"/>
+  <text x="885" y="362" fill="#ffe29a" font-size="34" font-weight="bold" font-family="Tahoma" text-anchor="middle">x + ۳</text>
+  <text x="885" y="390" fill="#b9c9ff" font-size="16" font-family="Tahoma" text-anchor="middle">در این عبارت، x متغیر است.</text>
+
+  <!-- کارت اجزای عبارت -->
+  <rect x="60" y="220" width="530" height="180" rx="25" fill="#172b55" stroke="#a78bfa" stroke-width="2"/>
+  <text x="325" y="260" fill="#c5a5ff" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲. اجزای عبارت جبری</text>
+  <text x="325" y="315" fill="white" font-size="37" font-weight="bold" font-family="Tahoma" text-anchor="middle">۴x + ۷</text>
+  <text x="450" y="355" fill="#ffe29a" font-size="21" font-family="Tahoma" text-anchor="middle">ضریب: ۴</text>
+  <text x="325" y="355" fill="#7cecff" font-size="21" font-family="Tahoma" text-anchor="middle">متغیر: x</text>
+  <text x="195" y="355" fill="#ffb5d4" font-size="21" font-family="Tahoma" text-anchor="middle">عدد ثابت: ۷</text>
+
+  <!-- کارت عبارت و معادله -->
+  <rect x="60" y="430" width="530" height="170" rx="25" fill="#172b55" stroke="#ffb86b" stroke-width="2"/>
+  <text x="325" y="472" fill="#ffd18c" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳. تفاوت عبارت و معادله</text>
+  <text x="325" y="520" fill="white" font-size="25" font-family="Tahoma" text-anchor="middle">عبارت جبری: ۲x + ۵</text>
+  <text x="325" y="565" fill="#7cecff" font-size="25" font-family="Tahoma" text-anchor="middle">معادله: ۲x + ۵ = ۱۳</text>
+  <text x="325" y="590" fill="#b9c9ff" font-size="16" font-family="Tahoma" text-anchor="middle">معادله دارای علامت مساوی است.</text>
+
+  <!-- کارت حل معادله -->
+  <rect x="630" y="430" width="510" height="350" rx="25" fill="#172b55" stroke="#49d6a5" stroke-width="2"/>
+  <text x="885" y="475" fill="#75f0bd" font-size="29" font-weight="bold" font-family="Tahoma" text-anchor="middle">۴. حل یک معادله</text>
+  <text x="885" y="525" fill="white" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲x + ۵ = ۱۳</text>
+  <path d="M790 545H980" stroke="#5576a8" stroke-width="2"/>
+  <text x="885" y="590" fill="#7cecff" font-size="26" font-family="Tahoma" text-anchor="middle">۲x = ۱۳ − ۵</text>
+  <text x="885" y="635" fill="#7cecff" font-size="26" font-family="Tahoma" text-anchor="middle">۲x = ۸</text>
+  <text x="885" y="680" fill="#ffe29a" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">x = ۴</text>
+  <rect x="790" y="705" width="190" height="48" rx="15" fill="#176c59"/>
+  <text x="885" y="737" fill="white" font-size="23" font-weight="bold" font-family="Tahoma" text-anchor="middle">پاسخ: ۴</text>
+
+  <!-- نکته -->
+  <rect x="60" y="630" width="530" height="150" rx="25" fill="#202c58" stroke="#ffe29a" stroke-width="2"/>
+  <text x="325" y="675" fill="#ffe29a" font-size="27" font-weight="bold" font-family="Tahoma" text-anchor="middle">نکته طلایی</text>
+  <text x="325" y="718" fill="white" font-size="22" font-family="Tahoma" text-anchor="middle">هر عملی را روی یک طرف معادله</text>
+  <text x="325" y="750" fill="white" font-size="22" font-family="Tahoma" text-anchor="middle">انجام می‌دهیم، باید روی طرف دیگر هم انجام دهیم.</text>
+
+  <text x="600" y="820" fill="#b9c9ff" font-size="18" font-family="Tahoma" text-anchor="middle">یاد بگیر • تمرین کن • پیشرفت کن</text>
+</svg>
