@@ -1301,10 +1301,15 @@
   function applyTheme() {
     if (!student) return;
 
-    app.classList.toggle(
-      "dark-theme",
-      student.theme === "dark"
-    );
+    // رنگ‌بندی تم در CSS روی پوسته سایت تعریف شده است.
+    const siteShell = $(".site-shell");
+
+    if (siteShell) {
+      siteShell.classList.toggle(
+        "dark-theme",
+        student.theme === "dark"
+      );
+    }
 
     document.body.dataset.theme = student.theme;
   }
