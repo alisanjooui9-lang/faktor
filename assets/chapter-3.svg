@@ -1,0 +1,161 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#102047"/>
+      <stop offset=".55" stop-color="#174d79"/>
+      <stop offset="1" stop-color="#472b83"/>
+    </linearGradient>
+    <linearGradient id="shape3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#80f5ff"/>
+      <stop offset="1" stop-color="#8872ff"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0a8"/>
+      <stop offset="1" stop-color="#ffad58"/>
+    </linearGradient>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg3)"/>
+
+  <!-- ستاره‌ها -->
+  <g fill="#fff" opacity=".7">
+    <circle cx="80" cy="90" r="3"/>
+    <circle cx="220" cy="180" r="2"/>
+    <circle cx="1080" cy="100" r="4"/>
+    <circle cx="1020" cy="750" r="3"/>
+    <circle cx="150" cy="720" r="3"/>
+    <circle cx="600" cy="80" r="2"/>
+    <circle cx="850" cy="180" r="2"/>
+    <circle cx="350" cy="800" r="3"/>
+    <circle cx="1130" cy="420" r="3"/>
+  </g>
+
+  <g stroke="#fff" fill="none" opacity=".1">
+    <circle cx="600" cy="390" r="320"/>
+    <circle cx="600" cy="390" r="250"/>
+  </g>
+
+  <!-- عنوان -->
+  <rect x="375" y="30" width="450" height="55" rx="27"
+        fill="#fff" fill-opacity=".1" stroke="#bbaaff"/>
+
+  <text x="600" y="67" text-anchor="middle"
+        font-family="Tahoma" font-size="24" font-weight="bold"
+        fill="#e2dcff">دنیای شگفت‌انگیز ریاضی هشتم</text>
+
+  <text x="600" y="155" text-anchor="middle"
+        font-family="Tahoma" font-size="57" font-weight="bold"
+        fill="#fff">فصل سوم: چندضلعی‌ها</text>
+
+  <text x="600" y="202" text-anchor="middle"
+        font-family="Tahoma" font-size="25"
+        fill="#9ff6ff">سفر به دنیای شکل‌ها، زاویه‌ها و تقارن</text>
+
+  <!-- شش ضلعی مرکزی -->
+  <g filter="url(#glow3)">
+    <polygon points="600,255 740,335 740,495 600,575 460,495 460,335"
+             fill="url(#shape3)" fill-opacity=".85"
+             stroke="#fff" stroke-width="5"/>
+    <polygon points="600,310 690,360 690,470 600,520 510,470 510,360"
+             fill="none" stroke="#fff" stroke-width="3" opacity=".65"/>
+  </g>
+
+  <text x="600" y="425" text-anchor="middle"
+        font-family="Tahoma" font-size="34" font-weight="bold"
+        fill="#182653">شش‌ضلعی</text>
+
+  <text x="600" y="470" text-anchor="middle"
+        font-family="Tahoma" font-size="22"
+        fill="#182653">۶ ضلع و ۶ رأس</text>
+
+  <!-- کارت تعریف -->
+  <rect x="750" y="250" width="390" height="175" rx="25"
+        fill="#fff" fill-opacity=".08" stroke="#8ffaff" stroke-width="2"/>
+
+  <text x="945" y="295" text-anchor="middle"
+        font-family="Tahoma" font-size="30" font-weight="bold"
+        fill="#8ffaff">چندضلعی چیست؟</text>
+
+  <text x="945" y="345" text-anchor="middle"
+        font-family="Tahoma" font-size="21" fill="#fff">
+    <tspan x="945" dy="0">شکل بسته‌ای که از پاره‌خط‌ها</tspan>
+    <tspan x="945" dy="36">تشکیل شده باشد.</tspan>
+  </text>
+
+  <text x="945" y="405" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#ffe59a">
+    ضلع‌ها در یک نقطه به هم می‌رسند.
+  </text>
+
+  <!-- کارت زاویه‌ها -->
+  <rect x="60" y="250" width="330" height="175" rx="25"
+        fill="#fff" fill-opacity=".08" stroke="#ffce80" stroke-width="2"/>
+
+  <text x="225" y="295" text-anchor="middle"
+        font-family="Tahoma" font-size="28" font-weight="bold"
+        fill="#ffe59a">مجموع زاویه‌های داخلی</text>
+
+  <text x="225" y="360" text-anchor="middle"
+        font-family="Tahoma" font-size="34" font-weight="bold"
+        fill="#fff">۱۸۰ × (n − ۲)</text>
+
+  <text x="225" y="400" text-anchor="middle"
+        font-family="Tahoma" font-size="19" fill="#fff">
+    n تعداد ضلع‌ها است.
+  </text>
+
+  <!-- شکل‌های هندسی -->
+  <rect x="60" y="610" width="1080" height="175" rx="25"
+        fill="#fff" fill-opacity=".08" stroke="#bbaaff"/>
+
+  <text x="600" y="652" text-anchor="middle"
+        font-family="Tahoma" font-size="27" font-weight="bold"
+        fill="#ffe59a">آشنایی با چندضلعی‌های گوناگون</text>
+
+  <!-- مثلث -->
+  <polygon points="165,735 215,665 265,735"
+           fill="url(#gold3)" stroke="#fff" stroke-width="3"/>
+
+  <text x="215" y="765" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#fff">مثلث</text>
+
+  <!-- مربع -->
+  <rect x="375" y="675" width="65" height="65"
+        fill="url(#shape3)" stroke="#fff" stroke-width="3"/>
+
+  <text x="407" y="765" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#fff">مربع</text>
+
+  <!-- پنج ضلعی -->
+  <polygon points="600,670 650,705 630,755 570,755 550,705"
+           fill="#e99aff" stroke="#fff" stroke-width="3"/>
+
+  <text x="600" y="785" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#fff">پنج‌ضلعی</text>
+
+  <!-- شش ضلعی -->
+  <polygon points="800,675 835,695 835,735 800,755 765,735 765,695"
+           fill="#71e7d0" stroke="#fff" stroke-width="3"/>
+
+  <text x="800" y="785" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#fff">شش‌ضلعی</text>
+
+  <!-- هشت ضلعی -->
+  <polygon points="1010,675 1040,675 1060,695 1060,725 1040,745 1010,745 990,725 990,695"
+           fill="#ffb875" stroke="#fff" stroke-width="3"/>
+
+  <text x="1025" y="785" text-anchor="middle"
+        font-family="Tahoma" font-size="18" fill="#fff">هشت‌ضلعی</text>
+
+  <text x="600" y="830" text-anchor="middle"
+        font-family="Tahoma" font-size="18"
+        fill="#d8d1ff">FACTOR • آموزش تصویری ریاضی هشتم</text>
+</svg>
