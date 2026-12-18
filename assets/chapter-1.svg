@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21145c"/>
+      <stop offset="100%" stop-color="#087e9a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe89a"/>
+      <stop offset="100%" stop-color="#ff9e59"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" rx="35" fill="url(#bg)"/>
+
+  <g fill="#fff" opacity=".7">
+    <circle cx="90" cy="90" r="3"/>
+    <circle cx="180" cy="350" r="4"/>
+    <circle cx="690" cy="100" r="3"/>
+    <circle cx="620" cy="390" r="4"/>
+    <circle cx="390" cy="70" r="2"/>
+    <circle cx="740" cy="280" r="2"/>
+  </g>
+
+  <g stroke="#b8a6ff" stroke-width="2" opacity=".35" fill="none">
+    <circle cx="400" cy="245" r="165"/>
+    <circle cx="400" cy="245" r="125"/>
+    <path d="M75 245 H725"/>
+    <path d="M400 65 V425"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <circle cx="400" cy="245" r="92" fill="#ffffff" opacity=".09"/>
+    <rect x="335" y="180" width="130" height="130" rx="28" fill="url(#gold)" transform="rotate(45 400 245)"/>
+  </g>
+
+  <text x="400" y="265" text-anchor="middle" font-size="82" font-weight="bold" fill="#35205c" font-family="Arial">±</text>
+
+  <g fill="#fff" font-family="Arial" font-weight="bold" text-anchor="middle">
+    <text x="175" y="175" font-size="55">-5</text>
+    <text x="620" y="170" font-size="55">+8</text>
+    <text x="180" y="350" font-size="48">¾</text>
+    <text x="620" y="350" font-size="48">-½</text>
+  </g>
+
+  <g stroke="#ffe89a" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M250 185 L310 220"/>
+    <path d="M550 185 L490 220"/>
+    <path d="M260 330 L320 285"/>
+    <path d="M540 330 L480 285"/>
+  </g>
+
+  <g fill="#ffe89a">
+    <circle cx="310" cy="220" r="6"/>
+    <circle cx="490" cy="220" r="6"/>
+    <circle cx="320" cy="285" r="6"/>
+    <circle cx="480" cy="285" r="6"/>
+  </g>
+
+  <text x="400" y="435" text-anchor="middle" fill="#fff" font-size="27" font-weight="bold" font-family="Arial">CHAPTER 01 • RATIONAL NUMBERS</text>
+</svg>
