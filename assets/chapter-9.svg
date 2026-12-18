@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c3d"/>
+      <stop offset="1" stop-color="#26305b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8cf4ff"/>
+      <stop offset="1" stop-color="#459aff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="1" stop-color="#ffad52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="850" rx="35" fill="url(#bg)"/>
+
+  <g stroke="#a8c9ff" stroke-width="1" opacity=".12">
+    <path d="M0 100H1200 M0 200H1200 M0 300H1200 M0 400H1200 M0 500H1200 M0 600H1200 M0 700H1200"/>
+    <path d="M100 0V850 M200 0V850 M300 0V850 M400 0V850 M500 0V850 M600 0V850 M700 0V850 M800 0V850 M900 0V850 M1000 0V850 M1100 0V850"/>
+  </g>
+
+  <text x="600" y="70" fill="#ffe9a8" font-size="25" font-family="Tahoma" text-anchor="middle">ریاضی هشتم | راهنمای تصویری فصل نهم</text>
+  <text x="600" y="140" fill="white" font-size="60" font-weight="bold" font-family="Tahoma" text-anchor="middle">دایره</text>
+  <text x="600" y="180" fill="#c6d9ff" font-size="22" font-family="Tahoma" text-anchor="middle">مرکز، شعاع، قطر، محیط و مساحت</text>
+
+  <!-- شکل اصلی دایره -->
+  <rect x="630" y="220" width="510" height="300" rx="25" fill="#172e55" stroke="#55d9ff" stroke-width="2"/>
+  <text x="885" y="260" fill="#8cf4ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۱. اجزای دایره</text>
+  <circle cx="885" cy="390" r="95" fill="#459aff" fill-opacity=".12" stroke="#8cf4ff" stroke-width="5"/>
+  <line x1="790" y1="390" x2="980" y2="390" stroke="#ffe9a8" stroke-width="4"/>
+  <line x1="885" y1="390" x2="951" y2="322" stroke="#ffbf69" stroke-width="5"/>
+  <circle cx="885" cy="390" r="6" fill="white"/>
+  <circle cx="790" cy="390" r="6" fill="#ffe9a8"/>
+  <circle cx="980" cy="390" r="6" fill="#ffe9a8"/>
+  <text x="885" y="414" fill="white" font-size="19" font-family="Tahoma" text-anchor="middle">مرکز</text>
+  <text x="920" y="342" fill="#ffbf69" font-size="20" font-family="Tahoma">شعاع</text>
+  <text x="885" y="475" fill="#ffe9a8" font-size="20" font-family="Tahoma" text-anchor="middle">قطر = دو برابر شعاع</text>
+
+  <!-- محیط -->
+  <rect x="60" y="220" width="530" height="300" rx="25" fill="#172e55" stroke="#a78bfa" stroke-width="2"/>
+  <text x="325" y="260" fill="#c5a5ff" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۲. محیط دایره</text>
+  <circle cx="325" cy="365" r="72" fill="none" stroke="#c5a5ff" stroke-width="7"/>
+  <path d="M325 365L397 365" stroke="#ffe9a8" stroke-width="4"/>
+  <text x="325" y="460" fill="white" font-size="27" font-family="Tahoma" text-anchor="middle">محیط = ۲ × π × شعاع</text>
+  <text x="325" y="495" fill="#ffe9a8" font-size="20" font-family="Tahoma" text-anchor="middle">π تقریباً برابر ۳٫۱۴ است.</text>
+
+  <!-- مساحت -->
+  <rect x="60" y="550" width="530" height="220" rx="25" fill="#172e55" stroke="#ffbf69" stroke-width="2"/>
+  <text x="325" y="595" fill="#ffd18c" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۳. مساحت دایره</text>
+  <circle cx="325" cy="675" r="48" fill="#ffbf69" fill-opacity=".2" stroke="#ffd18c" stroke-width="4"/>
+  <text x="325" y="685" fill="white" font-size="22" font-family="Tahoma" text-anchor="middle">πr²</text>
+  <text x="325" y="750" fill="#ffe9a8" font-size="25" font-family="Tahoma" text-anchor="middle">مساحت = π × شعاع × شعاع</text>
+
+  <!-- مثال -->
+  <rect x="630" y="550" width="510" height="220" rx="25" fill="#172e55" stroke="#52d9a8" stroke-width="2"/>
+  <text x="885" y="595" fill="#78f0bd" font-size="30" font-weight="bold" font-family="Tahoma" text-anchor="middle">۴. مثال کاربردی</text>
+  <text x="885" y="645" fill="white" font-size="24" font-family="Tahoma" text-anchor="middle">شعاع دایره = ۳ سانتی‌متر</text>
+  <text x="885" y="690" fill="#8cf4ff" font-size="24" font-family="Tahoma" text-anchor="middle">محیط ≈ ۱۸٫۸۴ سانتی‌متر</text>
+  <text x="885" y="730" fill="#ffe9a8" font-size="24" font-family="Tahoma" text-anchor="middle">مساحت ≈ ۲۸٫۲۶ سانتی‌متر مربع</text>
+
+  <text x="600" y="820" fill="#c6d9ff" font-size="19" font-family="Tahoma" text-anchor="middle">با شناخت شعاع و قطر، محیط و مساحت دایره را محاسبه کن.</text>
+</svg>
