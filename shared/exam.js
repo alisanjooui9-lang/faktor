@@ -174,7 +174,8 @@
 
     overlay.querySelector("#fx-close").addEventListener("click", close);
     overlay.addEventListener("click", event => {
-      if (event.target === overlay) close();
+      // پس از پایان آزمون، نتیجه فقط از دکمه‌های ثبت/بستن ذخیره شود.
+      if (event.target === overlay && !finished) close();
     });
   }
 
@@ -332,6 +333,9 @@
   }
 
   function renderQuestion() {
+    const closeButton = overlay?.querySelector("#fx-close");
+    if (closeButton) closeButton.hidden = false;
+
     const q = questions[index];
     const typeName = LABELS[q.t];
     const progress = Math.round(index / questions.length * 100);
@@ -499,6 +503,10 @@
     };
 
     finished = true;
+
+    // جلوگیری از خروج ناخواسته و ازدست‌رفتن نتیجه با دکمه ×
+    const closeButton = overlay?.querySelector("#fx-close");
+    if (closeButton) closeButton.hidden = true;
 
     content.innerHTML = `
       <div style="text-align:center;padding:18px">
